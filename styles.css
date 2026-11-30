@@ -19,10 +19,24 @@ body {
 }
 
 .grid div {
-  height: 70px;
-  width: 70px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 #score {
  text-align: right;
+}
+
+@media screen and (min-width: 600px) {
+
+  #game {
+    display: block;
+  }
+
+  .grid div {
+    height: 70px;
+    width: 70px;
+  }
+
 }
