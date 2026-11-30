@@ -34,4 +34,9 @@ body {
     display: block;
   }
 
+  .grid div {
+    height: 70px;
+    width: 70px;
+  }
+
 }
