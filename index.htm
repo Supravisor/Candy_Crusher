@@ -122,7 +122,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (startTime < new Date().getTime() - timer) {
       score = 0;
       scoreDisplay.innerHTML = score;
-      levelDisplay.innerText = "Level: 0";
+      levelDisplay.innerText = "0";
 
       startTime = new Date().getTime();
 
@@ -136,34 +136,34 @@ document.addEventListener("DOMContentLoaded", () => {
         startTime = 0;
     } else if (score > 99 && score < 109) {
         startTime = 0;
-        levelDisplay.innerText = "Level: 1";
+        levelDisplay.innerText = "1";
     } else if (score > 149 && score < 159) {
         startTime = 0;
     } else if (score > 199 && score < 209) {
         startTime = 0;
-        levelDisplay.innerText = "Level: 2";
+        levelDisplay.innerText = "2";
     } else if (score > 249 && score < 259) {
         startTime = 0;
     } else if (score > 299 && score < 309) {
         startTime = 0;
-        levelDisplay.innerText = "Level: 3";
+        levelDisplay.innerText = "3";
         timer = minute * 0.75;
     } else if (score > 349 && score < 359) {
         startTime = 0;
     } else if (score > 399 && score < 409) {
         startTime = 0;
-        levelDisplay.innerText = "Level: 4";
+        levelDisplay.innerText = "4";
     } else if (score > 449 && score < 459) {
         startTime = 0;
     } else if (score > 499 && score < 509) {
         startTime = 0;
-        levelDisplay.innerText = "Level: 5";
+        levelDisplay.innerText = "5";
     } else if (score > 599 && score < 609) {
         startTime = 0;
-        levelDisplay.innerText = "Level: 6";
+        levelDisplay.innerText = "6";
     } else if (score > 699 && score < 709) {
         startTime = 0;
-        levelDisplay.innerText = "Level: 7";
+        levelDisplay.innerText = "7";
     }
   };
 
@@ -309,9 +309,8 @@ document.addEventListener("DOMContentLoaded", () => {
     <div class="grid"></div>
     <div class="score-board">
       <h1>Candy Crusher</h1>
-      <h1>Score</h1>
-      <h1 id="score">0</h1>
-      <h1 id="level">Level: 0</h1>
+      <p>Score <span id="score">0</span></p>
+      <p>Level <span id="level">0</span></p>
     </div>
   </div>
 
