@@ -24,6 +24,12 @@ body {
   background-repeat: no-repeat;
 }
 
+p {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.8rem;
+}
+
 @media screen and (min-width: 600px) {
 
   #game {
