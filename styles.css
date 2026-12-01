@@ -24,10 +24,6 @@ body {
   background-repeat: no-repeat;
 }
 
-#score {
- text-align: right;
-}
-
 @media screen and (min-width: 600px) {
 
   #game {
