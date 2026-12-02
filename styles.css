@@ -28,6 +28,10 @@ body {
   background-repeat: no-repeat;
 }
 
+h1 {
+  height: 1em;
+}
+
 p {
   display: flex;
   justify-content: space-between;
