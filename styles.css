@@ -66,4 +66,9 @@ p {
     margin: unset;
   }
 
+  .score-board {
+    width: unset;
+  }
+
 }
+
