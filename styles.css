@@ -63,4 +63,8 @@ p {
 
 @media screen and (min-width: 800px) {
 
+  #game {
+    border: 1px solid green; 
+    width: 700px;
+  }
 }
