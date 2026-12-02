@@ -41,6 +41,19 @@ p {
     width: 70px;
   }
 
+ .grid, .score-board {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .score-board {
+    width: 560px;
+  }
+
+  h1 {
+    text-align: center;
+  }
+
 }
 
 @media screen and (min-width: 700px) {
@@ -49,4 +62,13 @@ p {
     display: flex;
   }
 
+  .grid, .score-board {
+    margin: unset;
+  }
+
+  .score-board {
+    width: unset;
+  }
+
 }
+
