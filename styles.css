@@ -5,8 +5,12 @@ body {
 }
 
 #game {
-  display: flex;
+  display: flex; 
+  flex-wrap: wrap; 
   justify-content: space-around;
+  width: 100%;
+  max-width: 1440px; 
+  margin: 0 auto;
 }
 
 .grid {
@@ -24,6 +28,10 @@ body {
   background-repeat: no-repeat;
 }
 
+h1 {
+  height: 1em;
+}
+
 p {
   display: flex;
   justify-content: space-between;
@@ -33,21 +41,18 @@ p {
 @media screen and (min-width: 600px) {
 
   #game {
-    display: block;
+    border: 1px solid orange; 
+    width: 580px;
+  }
+
+  .grid {
+    height: 560px;
+    width: 560px;
   }
 
   .grid div {
     height: 70px;
     width: 70px;
-  }
-
- .grid, .score-board {
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  .score-board {
-    width: 560px;
   }
 
   h1 {
@@ -56,19 +61,21 @@ p {
 
 }
 
-@media screen and (min-width: 700px) {
+@media screen and (min-width: 800px) {
 
   #game {
-    display: flex;
+    border: 1px solid green; 
+    width: 700px;
   }
 
-  .grid, .score-board {
-    margin: unset;
+  .grid {
+    height: 560px;
+    width: 560px;
   }
 
-  .score-board {
-    width: unset;
+  .grid div {
+    height: 70px;
+    width: 70px;
   }
 
 }
-
