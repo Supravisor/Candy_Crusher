@@ -46,6 +46,10 @@ p {
     margin-right: auto;
   }
 
+  .score-board {
+    width: 560px;
+  }
+
 }
 
 @media screen and (min-width: 700px) {
