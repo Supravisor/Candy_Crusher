@@ -62,4 +62,8 @@ p {
     display: flex;
   }
 
+  .grid, .score-board {
+    margin: unset;
+  }
+
 }
