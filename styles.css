@@ -60,20 +60,3 @@ p {
   }
 
 }
-
-@media screen and (min-width: 700px) {
-
-  #game {
-    display: flex;
-  }
-
-  .grid, .score-board {
-    margin: unset;
-  }
-
-  .score-board {
-    width: unset;
-  }
-
-}
-
