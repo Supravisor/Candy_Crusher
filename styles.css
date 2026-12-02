@@ -41,7 +41,8 @@ p {
 @media screen and (min-width: 600px) {
 
   #game {
-    display: block;
+    border: 1px solid orange; 
+    width: 580px;
   }
 
   .grid div {
