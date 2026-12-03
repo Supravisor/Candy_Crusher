@@ -42,7 +42,7 @@ p {
 
   #game {
     border: 1px solid orange; 
-    width: 580px;
+    width: 570px;
   }
 
   .grid {
@@ -61,21 +61,12 @@ p {
 
 }
 
-@media screen and (min-width: 800px) {
+@media screen and (min-width: 900px) {
 
   #game {
-    border: 1px solid green; 
-    width: 700px;
-  }
-
-  .grid {
-    height: 560px;
-    width: 560px;
-  }
-
-  .grid div {
-    height: 70px;
-    width: 70px;
+    border: none; 
+    justify-content: space-between;
+    width: unset;
   }
 
 }
