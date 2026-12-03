@@ -64,8 +64,9 @@ p {
 @media screen and (min-width: 900px) {
 
   #game {
-    border: 1px solid green; 
-    width: 700px;
+    border: none; 
+    justify-content: space-between;
+    width: unset;
   }
 
   .grid {
