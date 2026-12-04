@@ -40,6 +40,10 @@ p {
 
 @media screen and (min-width: 0px) {
 
+  #game {
+    border: 1px solid blue;
+  }
+
 }
 
 @media screen and (min-width: 600px) {
