@@ -49,6 +49,11 @@ p {
     width: calc(100vw / 9 * 8);
   }
 
+  .grid div {
+    height: calc(100vw / 9);
+    width: calc(100vw / 9);
+  }
+
 }
 
 @media screen and (min-width: 600px) {
