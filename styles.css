@@ -69,9 +69,7 @@ p {
 @media screen and (min-width: 840px) {
 
   #game {
-    border: none; 
-    justify-content: space-between;
-    width: unset;
+    justify-content: space-around;
   }
 
 }
