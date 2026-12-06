@@ -28,10 +28,6 @@ body {
   background-repeat: no-repeat;
 }
 
-h1 {
-  height: 1em;
-}
-
 p {
   display: flex;
   justify-content: space-between;
@@ -39,10 +35,6 @@ p {
 }
 
 @media screen and (min-width: 0px) {
-
-  #game {
-    border: 1px solid blue;
-  }
 
   .grid {
     height: calc(100vw / 9 * 8);
@@ -62,11 +54,6 @@ p {
 
 @media screen and (min-width: 600px) {
 
-  #game {
-    border: 1px solid orange; 
-    width: 570px;
-  }
-
   .grid {
     height: 560px;
     width: 560px;
@@ -77,18 +64,31 @@ p {
     width: 70px;
   }
 
-  h1 {
-    text-align: center;
+}
+
+@media screen and (min-width: 840px) {
+
+  #game {
+    justify-content: space-around;
+  }
+
+  .score-board {
+    padding-left: 2em;
+    width: 230px;
   }
 
 }
 
-@media screen and (min-width: 900px) {
+@media screen and (min-width: 940px) {
 
   #game {
-    border: none; 
-    justify-content: space-between;
+    justify-content: space-around;
+  }
+
+  .score-board {
+    padding-left: 0;
     width: unset;
   }
 
 }
+
