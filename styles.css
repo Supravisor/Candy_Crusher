@@ -85,4 +85,10 @@ p {
     justify-content: space-around;
   }
 
+  .score-board {
+    padding-left: 0;
+    width: unset;
+  }
+
 }
+
