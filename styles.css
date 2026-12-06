@@ -69,10 +69,6 @@ p {
     width: 70px;
   }
 
-  h1 {
-    text-align: center;
-  }
-
 }
 
 @media screen and (min-width: 900px) {
