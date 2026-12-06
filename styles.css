@@ -81,4 +81,8 @@ p {
 
 @media screen and (min-width: 940px) {
 
+  #game {
+    justify-content: space-around;
+  }
+
 }
