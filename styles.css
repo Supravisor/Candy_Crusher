@@ -72,4 +72,9 @@ p {
     justify-content: space-around;
   }
 
+  .score-board {
+    padding-left: 2em;
+    width: 230px;
+  }
+
 }
