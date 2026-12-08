@@ -8,8 +8,6 @@ body {
   display: flex; 
   flex-wrap: wrap; 
   justify-content: space-around;
-  width: 100%;
-  max-width: 1440px; 
   margin: 0 auto;
 }
 
@@ -46,13 +44,9 @@ p {
     width: calc(100vw / 9);
   }
 
-  h1 {
-    text-align: center;
-  }
-
 }
 
-@media screen and (min-width: 600px) {
+@media screen and (min-width: 625px) {
 
   .grid {
     height: 560px;
