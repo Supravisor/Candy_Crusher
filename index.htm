@@ -107,7 +107,7 @@ document.addEventListener("DOMContentLoaded", () => {
     checkColumn(48, 3);
     checkRow(62, 3, notValidThree);
 
-    // return invalid move
+    // invalid move
     if (score === oldScore) {
       squares[memSquareIdBeingReplaced].style.backgroundImage = memColourBeingDragged;
       squares[memSquareIdBeingDragged].style.backgroundImage = memColourBeingReplaced;
@@ -164,6 +164,9 @@ document.addEventListener("DOMContentLoaded", () => {
     } else if (score > 699 && score < 709) {
         startTime = 0;
         levelDisplay.innerText = "7";
+    } else if (score > 799 && score < 809) {
+        startTime = 0;
+        levelDisplay.innerText = "8";
     }
   };
 
