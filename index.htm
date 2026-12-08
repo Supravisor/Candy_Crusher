@@ -132,6 +132,8 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     // level up
+    let scoreLevel = parseInt(score/100);
+
     if (score > 49 && score < 59) {
         startTime = 0;
     } else if (score > 99 && score < 109) {
