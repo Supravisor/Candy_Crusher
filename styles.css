@@ -44,10 +44,6 @@ p {
     width: calc(100vw / 9);
   }
 
-  h1 {
-    text-align: center;
-  }
-
 }
 
 @media screen and (min-width: 600px) {
