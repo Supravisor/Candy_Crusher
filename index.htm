@@ -138,6 +138,8 @@ document.addEventListener("DOMContentLoaded", () => {
         startTime = 0;
     } else if (score > (scoreLevel * 100) + 49 && score < (scoreLevel * 100) + 59) {
         startTime = 0;
+    } else if (score > (scoreLevel * 100) + 90 && score < (scoreLevel * 100) + 110) {
+        startTime = 0;
     }
 
     levelDisplay.innerText = parseInt(score/100);
