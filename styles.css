@@ -32,6 +32,13 @@ p {
   font-size: 1.8rem;
 }
 
+#pause {
+  display: none;
+  position: fixed;
+  top: 50vh;
+  left: calc(50vw - 52px);
+}
+
 @media screen and (min-width: 0px) {
 
   .grid {
