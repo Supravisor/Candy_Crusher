@@ -121,15 +121,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // reset game
     if (startTime < new Date().getTime() - timer) {
-      score = 0;
-      scoreDisplay.innerHTML = score;
-      levelDisplay.innerText = "0";
-
-      startTime = new Date().getTime();
-
-      for (let i = 0; i < 56; i++) {
-        squares[i + width].style.backgroundImage = "";
-      }
+      grid.style.display = "none";
     }
 
     // level up
