@@ -12,6 +12,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const grid = document.querySelector(".grid");
   const scoreDisplay = document.getElementById("score");
   const levelDisplay = document.getElementById("level");
+  const pause = document.getElementById("pause");
   const width = 8;
   const squares = [];
   let score = 0;
@@ -120,15 +121,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // reset game
     if (startTime < new Date().getTime() - timer) {
-      score = 0;
-      scoreDisplay.innerHTML = score;
-      levelDisplay.innerText = "0";
-
-      startTime = new Date().getTime();
-
-      for (let i = 0; i < 56; i++) {
-        squares[i + width].style.backgroundImage = "";
-      }
+      grid.style.display = "none";
+      pause.style.display = "block";
     }
 
     // level up
@@ -275,6 +269,10 @@ document.addEventListener("DOMContentLoaded", () => {
     checkColumn(48, 3);
   }, 300);
 
+  pause.addEventListener("click", () => {
+
+  });
+
 });
   </script>
 </head>
@@ -288,6 +286,10 @@ document.addEventListener("DOMContentLoaded", () => {
       <p>Score <span id="score">0</span></p>
       <p>Level <span id="level">0</span></p>
     </div>
+  </div>
+
+  <div id="pause">
+    <button>Restart game</button>
   </div>
 
 </body>
