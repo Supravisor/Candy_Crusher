@@ -279,6 +279,10 @@ document.addEventListener("DOMContentLoaded", () => {
     startTime = new Date().getTime();
     levelDisplay.innerText = "0";
 
+    for (let i = 0; i < 56; i++) {
+      squares[i + width].style.backgroundImage = "";
+    }
+
   });
 
 });
