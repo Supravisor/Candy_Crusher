@@ -270,6 +270,18 @@ document.addEventListener("DOMContentLoaded", () => {
   }, 300);
 
   pause.addEventListener("click", () => {
+    grid.style.display = "flex";
+    pause.style.display = "none";
+
+    score = 0;
+    scoreDisplay.innerHTML = score;
+
+    startTime = new Date().getTime();
+    levelDisplay.innerText = "0";
+
+    for (let i = 0; i < 56; i++) {
+      squares[i + width].style.backgroundImage = "";
+    }
 
   });
 
