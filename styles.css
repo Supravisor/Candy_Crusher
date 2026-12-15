@@ -40,9 +40,8 @@ button {
 
 #pause {
   display: none;
-  position: fixed;
-  top: 50vh;
-  left: calc(50vw - 52px);
+  width: 104px;
+  margin: 5em auto;
 }
 
 @media screen and (min-width: 0px) {
