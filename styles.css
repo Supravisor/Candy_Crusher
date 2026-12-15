@@ -40,6 +40,7 @@ button {
 
 #pause {
   display: none;
+  width: 104px;
 }
 
 @media screen and (min-width: 0px) {
