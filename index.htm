@@ -9,6 +9,7 @@
   <link href="./styles.css" rel="stylesheet" />
   <script>
 document.addEventListener("DOMContentLoaded", () => {
+  const body = document.querySelector("body");
   const grid = document.querySelector(".grid");
   const scoreDisplay = document.getElementById("score");
   const levelDisplay = document.getElementById("level");
@@ -123,6 +124,9 @@ document.addEventListener("DOMContentLoaded", () => {
     if (startTime < new Date().getTime() - timer) {
       grid.style.display = "none";
       pause.style.display = "block";
+
+      body.style.background = "rgb(255, 255, 255)";
+      body.style.background = "black";
     }
 
     // level up
@@ -132,6 +136,25 @@ document.addEventListener("DOMContentLoaded", () => {
       startTime = 0;
     } else if (score > (scoreLevel * 100) + 90 && score < (scoreLevel * 100) + 110) {
         startTime = 0;
+    }
+
+    const background = [
+      "rgb(255, 255, 255)",
+      "rgb(255, 180, 180)",
+      "rgb(250, 160, 160)",
+      "rgb(240, 140, 140)",
+      "rgb(180, 255, 180)",
+      "rgb(160, 250, 160)",
+      "rgb(140, 240, 140)",
+      "rgb(180, 180, 255)",
+      "rgb(160, 160, 250)",
+      "rgb(140, 140, 240)",
+      "rgb(255, 255, 180)",
+      "rgb(250, 250, 160)"
+    ];
+
+    if (scoreLevel <= background.length) {
+      body.style.background = background[scoreLevel];
     }
 
     levelDisplay.innerText = parseInt(score/100);

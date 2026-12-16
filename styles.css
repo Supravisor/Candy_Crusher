@@ -2,6 +2,7 @@
 body {
   margin: 16px;
   font-family: Arial;
+  background: rgb(240, 240, 140);
 }
 
 #game {
@@ -12,6 +13,7 @@ body {
 }
 
 .grid {
+  background: white;
   height: 560px;
   width: 560px;
   display: flex;
