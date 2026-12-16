@@ -154,7 +154,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ];
 
     if (scoreLevel <= background.length) {
-
+      body.style.background = background[scoreLevel];
     }
 
     levelDisplay.innerText = parseInt(score/100);
