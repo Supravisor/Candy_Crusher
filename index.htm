@@ -120,6 +120,8 @@ document.addEventListener("DOMContentLoaded", () => {
       }, 150);
     }
 
+    checkCandies();
+
     // reset game
     if (startTime < new Date().getTime() - timer) {
       grid.style.display = "none";
