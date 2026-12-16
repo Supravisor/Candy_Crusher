@@ -13,6 +13,7 @@ body {
 }
 
 .grid {
+  background: white;
   height: 560px;
   width: 560px;
   display: flex;
