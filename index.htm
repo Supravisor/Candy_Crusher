@@ -150,9 +150,7 @@ document.addEventListener("DOMContentLoaded", () => {
       "rgb(250, 160, 120)"
     ];
 
-    if (scoreLevel <= background.length) {
-      body.style.background = background[scoreLevel];
-    }
+    body.style.background = background[scoreLevel %= background.length];
 
     levelDisplay.innerText = parseInt(score/100);
   };
