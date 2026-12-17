@@ -160,15 +160,13 @@ document.addEventListener("DOMContentLoaded", () => {
           squares[i].style.backgroundImage = candyColours[randomColour];
         }
       }
+    }
 
-      const firstRow = [0, 1, 2, 3, 4, 5, 6, 7];
-      const isFirstRow = firstRow.includes(i);
-
-      if (isFirstRow && squares[i].style.backgroundImage === "") {
+    for (let i = 0; i < width; i++) {
+      if (squares[i].style.backgroundImage === "") {
         let randomColour =  Math.floor(Math.random() * candyColours.length);
         squares[i].style.backgroundImage = candyColours[randomColour];
       }
-
     }
   }
 
