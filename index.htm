@@ -274,7 +274,6 @@ document.addEventListener("DOMContentLoaded", () => {
   checkColumn(48, 3);
 
   function checkCandies() {
-
     setTimeout(() => {
       oldScore = score;
       moveDown();
@@ -290,11 +289,11 @@ document.addEventListener("DOMContentLoaded", () => {
       checkRow(61, 4, notValidFour);
       checkColumn(48, 3);
       checkRow(62, 3, notValidThree);
-    }, 800);
 
-    if (score !== oldScore) {
-      checkCandies();
-    }
+      if (score !== oldScore) {
+        checkCandies();
+      }
+    }, 800);
   }
 
   checkCandies();
