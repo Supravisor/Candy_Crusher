@@ -274,6 +274,8 @@ document.addEventListener("DOMContentLoaded", () => {
   checkColumn(48, 3);
 
   function checkCandies() {
+    oldScore = score;
+
     setTimeout(() => {
       moveDown();
       checkColumn(8, 8);
