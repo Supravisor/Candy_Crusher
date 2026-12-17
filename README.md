@@ -1,5 +1,7 @@
 I followed the video walk through on Ania Kubrow's <a href="https://github.com/kubowania/candy-crush">GitHub page</a> to start this version of Candy Crusher.
 
+Some of the game logic needed fixing. Also, the number of candies that can be cleared needed increasing.
+
 ## MIT Licence
 Copyright (c) 2020 Ania Kubow<br />
 Copyright (c) 2026 Supravisor
