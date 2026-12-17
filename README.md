@@ -2,6 +2,13 @@ I followed the video walk through on Ania Kubrow's <a href="https://github.com/k
 
 Some of the game logic needed fixing. Also, the number of candies that can be cleared needed increasing.
 
+## Features
+* invalid move includes when the swap results in candies cleared
+* replaced hardcoded match-checking with dynamic logic
+* a timer
+* thed background colour changes every 100 points
+* removed the `setInterval` function
+
 ## MIT Licence
 Copyright (c) 2020 Ania Kubow<br />
 Copyright (c) 2026 Supravisor
