@@ -308,10 +308,10 @@ document.addEventListener("DOMContentLoaded", () => {
     startTime = new Date().getTime();
     levelDisplay.innerText = "0";
 
-    for (let i = 0; i < 56; i++) {
-      squares[i + width].style.backgroundImage = "";
+    for (let i = 0; i < width ** 2; i++) {
+      let randomColour = Math.floor(Math.random() * candyColours.length);
+      squares[i].style.backgroundImage = candyColours[randomColour];
     }
-
   });
 
 });
