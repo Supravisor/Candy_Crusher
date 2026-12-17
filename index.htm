@@ -95,19 +95,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     oldScore = score;
 
-    moveDown();
-    checkColumn(8, 8);
-    checkRow(59, 8, notValidEight);
-    checkColumn(16, 7);
-    checkRow(58, 7, notValidSeven);
-    checkColumn(24, 6);
-    checkRow(59, 6, notValidSix);
-    checkColumn(32, 5);
-    checkRow(60, 5, notValidFive);
-    checkColumn(40, 4);
-    checkRow(61, 4, notValidFour);
-    checkColumn(48, 3);
-    checkRow(62, 3, notValidThree);
+    checkMatches();
 
     // invalid move
     if (score === oldScore) {
@@ -236,13 +224,6 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
-  checkRow(59, 8, notValidEight);
-  checkRow(58, 7, notValidSeven);
-  checkRow(59, 6, notValidSix);
-  checkRow(60, 5, notValidFive);
-  checkRow(61, 4, notValidFour);
-  checkRow(62, 3, notValidThree);
-
   // check for column
   function checkColumn(grid, number) {
     for (let i = 0; i < grid; i++) {
@@ -266,29 +247,26 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
-  checkColumn(8, 8);
-  checkColumn(16, 7);
-  checkColumn(24, 6);
-  checkColumn(32, 5);
-  checkColumn(40, 4);
-  checkColumn(48, 3);
+  function checkMatches() {
+    moveDown();
+    checkColumn(8, 8);
+    checkRow(59, 8, notValidEight);
+    checkColumn(16, 7);
+    checkRow(58, 7, notValidSeven);
+    checkColumn(24, 6);
+    checkRow(59, 6, notValidSix);
+    checkColumn(32, 5);
+    checkRow(60, 5, notValidFive);
+    checkColumn(40, 4);
+    checkRow(61, 4, notValidFour);
+    checkColumn(48, 3);
+    checkRow(62, 3, notValidThree);
+  }
 
   function checkCandies() {
     setTimeout(() => {
       oldScore = score;
-      moveDown();
-      checkColumn(8, 8);
-      checkRow(59, 8, notValidEight);
-      checkColumn(16, 7);
-      checkRow(58, 7, notValidSeven);
-      checkColumn(24, 6);
-      checkRow(59, 6, notValidSix);
-      checkColumn(32, 5);
-      checkRow(60, 5, notValidFive);
-      checkColumn(40, 4);
-      checkRow(61, 4, notValidFour);
-      checkColumn(48, 3);
-      checkRow(62, 3, notValidThree);
+      checkMatches();
 
       const hasEmptySquares = squares.some(square => square.style.backgroundImage === "");
 
