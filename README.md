@@ -6,8 +6,14 @@ Some of the game logic needed fixing. Also, the number of candies that can be cl
 * invalid move includes when the swap results in candies cleared
 * replaced hardcoded match-checking with dynamic logic
 * a timer
-* thed background colour changes every 100 points
+* the background colour changes every 100 points
 * removed the `setInterval` function
+
+## How it works
+* Board initialisation: Generates an 8 × 8 grid, assigning each a unique numeric `id` and a random background image from a selection of six candies.
+* User interaction: Uses event listeners to let the player swap adjacent candies horizontally or vertically.
+* Match detection and gravity: Scans rows and columns for consecutive matching candies. Matched squares are cleared, points are added to the score, and candies are shifted downward while spawning new ones at the top.
+* Progression and timer: Tracks a sixty second countdown starting on the first move. Every 100 points increments the level, changes the background color, and resets the timer. When time expires, the board is hidden and a restart button appears.
 
 ## MIT Licence
 Copyright (c) 2020 Ania Kubow<br />
