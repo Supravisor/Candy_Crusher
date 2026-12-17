@@ -292,7 +292,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       const hasEmptySquares = squares.some(square => square.style.backgroundImage === "");
 
-      if (score !== oldScore) {
+      if (score !== oldScore || hasEmptySquares) {
         checkCandies();
       }
     }, 800);
