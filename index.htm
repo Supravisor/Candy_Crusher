@@ -275,6 +275,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   function checkCandies() {
     setTimeout(() => {
+      oldScore = score;
       moveDown();
       checkColumn(8, 8);
       checkRow(59, 8, notValidEight);
@@ -288,14 +289,16 @@ document.addEventListener("DOMContentLoaded", () => {
       checkRow(61, 4, notValidFour);
       checkColumn(48, 3);
       checkRow(62, 3, notValidThree);
-    }, 800);
 
-    if (score !== oldScore) {
-      setTimeout(() => {
+      const hasEmptySquares = squares.some(square => square.style.backgroundImage === "");
+
+      if (score !== oldScore || hasEmptySquares) {
         checkCandies();
-      }, 800);
-    }
+      }
+    }, 800);
   }
+
+  checkCandies();
 
   pause.addEventListener("click", () => {
     grid.style.display = "flex";
@@ -308,10 +311,10 @@ document.addEventListener("DOMContentLoaded", () => {
     startTime = new Date().getTime();
     levelDisplay.innerText = "0";
 
-    for (let i = 0; i < 56; i++) {
-      squares[i + width].style.backgroundImage = "";
+    for (let i = 0; i < width ** 2; i++) {
+      let randomColour = Math.floor(Math.random() * candyColours.length);
+      squares[i].style.backgroundImage = candyColours[randomColour];
     }
-
   });
 
 });
