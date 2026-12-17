@@ -8,6 +8,7 @@ Some of the game logic needed fixing. Also, the number of candies that can be cl
 * a timer
 * the background colour changes every 100 points
 * removed the `setInterval` function
+* refactored code to enforce separation of concerns between HTML, CSS, and JS files
 
 ## How it works
 * Board initialisation: Generates an 8 × 8 grid, assigning each a unique numeric `id` and a random background image from a selection of six candies.
